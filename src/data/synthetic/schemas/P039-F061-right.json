@@ -1,0 +1,7 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "integer",
+  "minLength": 3,
+  "maxLength": 8,
+  "pattern": "^[A-Z0-9]+$"
+}

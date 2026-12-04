@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "string",
+  "minLength": 3,
+  "maxLength": 8,
+  "pattern": "^[A-Z0-9]+$",
+  "title": "Schema F16",
+  "description": "Synthetic fixture F16; annotation only.",
+  "$comment": "fixture-F16",
+  "default": null,
+  "examples": [
+    "example"
+  ]
+}

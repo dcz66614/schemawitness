@@ -1,0 +1,7 @@
+{
+  "multipleOf": 0.5,
+  "maximum": 100,
+  "minimum": 0,
+  "type": "number",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

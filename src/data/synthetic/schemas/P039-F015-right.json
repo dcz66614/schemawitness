@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "number",
+  "minimum": 0,
+  "maximum": 100,
+  "multipleOf": 0.5,
+  "title": "Schema F15",
+  "description": "Synthetic fixture F15; annotation only.",
+  "$comment": "fixture-F15",
+  "default": null,
+  "examples": [
+    "example"
+  ]
+}

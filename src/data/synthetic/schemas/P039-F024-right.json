@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "patternProperties": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string"
+    },
+    "properties": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "patternProperties"
+  ],
+  "title": "Schema F24",
+  "description": "Synthetic fixture F24; annotation only.",
+  "$comment": "fixture-F24",
+  "default": null,
+  "examples": [
+    "example"
+  ]
+}

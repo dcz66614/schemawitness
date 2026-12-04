@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "kind": {
+      "const": "user"
+    },
+    "id": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "kind",
+    "id"
+  ],
+  "title": "Schema F22",
+  "description": "Synthetic fixture F22; annotation only.",
+  "$comment": "fixture-F22",
+  "default": null,
+  "examples": [
+    "example"
+  ]
+}

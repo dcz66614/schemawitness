@@ -1,0 +1,1 @@
+{"compilerOptions":{"allowImportingTsExtensions":false,"declaration":false,"noEmit":false,"outDir":"dist","rootDir":"src","sourceMap":false,"types":[]},"extends":"./tsconfig.json","include":["src/cli","src/core"]}

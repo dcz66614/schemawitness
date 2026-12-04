@@ -1,0 +1,24 @@
+{
+  "required": [
+    "name",
+    "price"
+  ],
+  "properties": {
+    "tags": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "price": {
+      "minimum": 0,
+      "type": "number"
+    },
+    "name": {
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

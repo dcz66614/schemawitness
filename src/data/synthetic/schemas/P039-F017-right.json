@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "string",
+  "enum": [
+    "active",
+    "paused",
+    "archived"
+  ],
+  "title": "Schema F17",
+  "description": "Synthetic fixture F17; annotation only.",
+  "$comment": "fixture-F17",
+  "default": null,
+  "examples": [
+    "example"
+  ]
+}

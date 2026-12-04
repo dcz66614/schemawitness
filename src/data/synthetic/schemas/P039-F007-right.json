@@ -1,0 +1,11 @@
+{
+  "uniqueItems": true,
+  "maxItems": 5,
+  "minItems": 1,
+  "items": {
+    "minimum": 0,
+    "type": "integer"
+  },
+  "type": "array",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

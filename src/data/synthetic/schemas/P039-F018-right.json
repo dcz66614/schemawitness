@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "theme": {
+      "type": "string",
+      "enum": [
+        "light",
+        "dark"
+      ]
+    },
+    "notifications": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "theme"
+  ],
+  "additionalProperties": true,
+  "title": "Schema F18",
+  "description": "Synthetic fixture F18; annotation only.",
+  "$comment": "fixture-F18",
+  "default": null,
+  "examples": [
+    "example"
+  ]
+}

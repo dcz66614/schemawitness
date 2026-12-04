@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "integer",
+    "minimum": 0
+  },
+  "minItems": 1,
+  "maxItems": 5,
+  "uniqueItems": true,
+  "title": "Schema F19",
+  "description": "Synthetic fixture F19; annotation only.",
+  "$comment": "fixture-F19",
+  "default": null,
+  "examples": [
+    "example"
+  ]
+}

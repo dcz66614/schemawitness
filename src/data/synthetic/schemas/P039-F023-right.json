@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "prefixItems": [
+    {
+      "type": "string"
+    },
+    {
+      "type": "integer"
+    }
+  ],
+  "items": false,
+  "title": "Schema F23",
+  "description": "Synthetic fixture F23; annotation only.",
+  "$comment": "fixture-F23",
+  "default": null,
+  "examples": [
+    "example"
+  ]
+}

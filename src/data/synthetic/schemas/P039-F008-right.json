@@ -1,0 +1,20 @@
+{
+  "required": [
+    "street",
+    "city"
+  ],
+  "properties": {
+    "zip": {
+      "pattern": "^[0-9]{5}$",
+      "type": "string"
+    },
+    "city": {
+      "type": "string"
+    },
+    "street": {
+      "type": "string"
+    }
+  },
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}
